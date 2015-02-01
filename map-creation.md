@@ -1,5 +1,3 @@
-# Map Creation
-
 ## Using the editor
 
 1. Download and unzip the .love file into a working directory.
