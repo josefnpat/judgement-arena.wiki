@@ -1,4 +1,4 @@
-**If you have a good map, and would like to have it in the game, simply open up an issue!**
+**If you have a good map, and would like to have it in the game, [open up an issue](https://github.com/josefnpat/judgement-arena/issues/new)!**
 
 ## Using the editor
 
