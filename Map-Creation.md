@@ -50,13 +50,14 @@
 
 ##Notes:
 
+* To see map changes in-game, you will need to restart the game.
+* Corridors must be two units wide.
+* There must be at least four spawn points.
+* When players start the map, they will be placed in the first four spawn points in order. When they respawn, they will be placed randomly.
 * The current texture you are using is in the upper right.
 * The current color you are using is in the lower right.
 * The window is re-sizable.
 * There are currently 16 textures. Using the numbers, you can select the first nine textures. To select the rest, hold shift to add 10 to the index. e.g. To select texture 16, you would hold shift and 6.
-* Corridors must be two units wide.
 * Angles must intersect on the sides, not just the corners. This makes sure you can't see or shoot through them.
 * Players must be enclosed entirely in the arena.
 * Long hallways & Large areas are discouraged due to max raycasting length.
-* When players start the map, they will be placed in the first four spawn points in order. When they respawn, they will be placed randomly.
-* There must be at least four spawn points.
