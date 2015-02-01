@@ -50,7 +50,6 @@
 
 ##Notes:
 
-* To see map changes in-game, you will need to restart the game.
 * Corridors must be two units wide.
 * There must be at least four spawn points.
 * When players start the map, they will be placed in the first four spawn points in order. When they respawn, they will be placed randomly.
