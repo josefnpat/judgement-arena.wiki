@@ -1,3 +1,5 @@
+**If you have a good map, and would like to have it in the game, simply open up an issue!**
+
 ## Using the editor
 
 1. Download and unzip the .love file into a working directory.
@@ -57,5 +59,3 @@
 * Players must be enclosed entirely in the arena.
 * Long hallways & Large areas are discouraged due to max raycasting length.
 * When players start the map, they will be placed in the first four spawn points in order. When they respawn, they will be placed randomly.
-
-If you have a good map, and would like to have it in the game, simply open up an issue!
