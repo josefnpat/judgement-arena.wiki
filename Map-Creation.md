@@ -25,7 +25,7 @@
           author = "Wiki Guide Editor",
         }`
 
-5. Run the "src" folder on your [love.exe](http://love2d.org).
+5. Run the "src" folder on your [love binary](http://love2d.org).
 
         love src/
 
