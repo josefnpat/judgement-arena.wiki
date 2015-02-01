@@ -2,30 +2,30 @@
 
 1. Download and unzip the .love file into a working directory.
 
-    mkdir working && cd working
-    unzip JA_v40-\[f72402b\].love
+        mkdir working && cd working
+        unzip JA_v40-\[f72402b\].love
 
 2. Rename the folder to "src"
 
-    cd ..
-    mv working src
+        cd ..
+        mv working src
 
 3. In the "src/assets/maps" folder, duplicate the "blank" directory to what you want the map to be named in a raw sense. (e.g. "
 
-    cp src/maps/blank src/maps/example -r
+        cp src/maps/blank src/maps/example -r
 
 4. Edit the map info (src/maps/example/info.lua) file to contain your full map name, a short description of the map, and your name as the author. For example:
 
-    return {
-      name = "Example Map",
-      notes = "This is an example map.",
-      suggested_players = 4,
-      author = "Wiki Guide Editor",
-    }
+        return {
+          name = "Example Map",
+          notes = "This is an example map.",
+          suggested_players = 4,
+          author = "Wiki Guide Editor",
+        }`
 
 5. Run the "src" folder on your [love.exe](http://love2d.org).
 
-    love src/
+        love src/
 
 6. Find the map you made, open debug mode (Left-Shift+`) and press "e"
 
