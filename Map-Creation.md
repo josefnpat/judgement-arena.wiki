@@ -37,7 +37,7 @@
 
 ![Map Editor State](http://i.imgur.com/hrlrY7Y.png)
 
-##Commands:
+## Commands:
 
 * LMC - Place current tile at mouse position.
 * RMC - Place spawn point or rotate current spawn point.
@@ -48,7 +48,7 @@
 * 1-16 - Select different tile.
 * 0 - Select open area.
 
-##Notes:
+## Notes:
 
 ### Current
 
